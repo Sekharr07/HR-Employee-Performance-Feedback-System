@@ -118,8 +118,6 @@ This project is designed to support HR and employee feedback workflows:
 
 ## Setup and Run
 
-> This repository currently does not include dependency lock/manifests (e.g., `package.json`, `requirements.txt`), so dependencies are installed manually.
-
 ### 1) Prerequisites
 
 - Node.js 18+ and npm
@@ -181,7 +179,6 @@ Open:
 
 ## Current Limitations
 
-- No tracked dependency manifests (`package.json`, `requirements.txt`) in the repository.
 - No automated linting/test configuration present in the repository.
 - Mixed prototype-level code with partial/in-progress integration between Node and Flask flows.
 
@@ -189,8 +186,6 @@ Open:
 
 ## Suggested Next Improvements
 
-- Add and commit `package.json` and `requirements.txt` (or `pyproject.toml`).
-- Add environment-based configuration and secret management.
 - Add input validation and secure password handling (hashing/salting).
 - Add automated tests and CI workflow.
 - Separate frontend, Node API, and ML service into clearer modules/services.
